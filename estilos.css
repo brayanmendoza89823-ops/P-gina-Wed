@@ -1,0 +1,102 @@
+html{
+    background-color: #6495ED;
+}
+img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+header{
+    background-color: transparent;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+nav{
+    background-color: #F8F8FF; /*#800000;*/
+    border: 1px solid black;
+    width: auto;
+    height: auto;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+nav li a{
+    height: auto;
+    width: auto;
+    justify-content: center;
+    display: inline-block;
+    margin: 0;
+
+}
+main{
+    background-color: #FFFAFA;
+    border: 1px solid black;
+    width: auto;
+    height: auto;
+    border-radius: 8px;
+    align-items: center;
+    text-align: center;
+    align-content: center;
+    justify-content: center;
+    padding: 18px;
+    font-family: cursive;
+    color: #00008B;
+}
+main a{
+    display: inline-block;
+    width: auto;
+    margin: 0;
+}
+.letra{
+    color: black;
+}
+.BIENVENIDO{
+    height: auto;
+    width: 400px;
+    justify-self: center;
+}
+.prof{
+    height: auto;
+    width: 200px;
+    justify-self: center;
+}
+.imagen{
+    height: auto;
+    width: 120px;
+    justify-self: center;
+    box-sizing: border-box;
+    display: inline-block;
+}
+.imagen1{
+    height: auto;
+    width: 180px;
+    justify-self: center;
+    border: 2px solid goldenrod;
+    padding: 4px;
+    text-decoration: none;
+}
+.caja{
+    padding: 1px;
+    margin: 3px;
+    width: auto;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    text-shadow:  0 0 10px blue, 0 0 20px #22d449;
+    text-transform: uppercase;
+    border-radius: 16px;
+}
+footer{
+    background-color: transparent;
+    border: 1px solid black;
+    width: auto;
+    height: auto;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    align-content: center;
+}

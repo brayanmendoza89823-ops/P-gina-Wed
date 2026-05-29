@@ -1,0 +1,137 @@
+.menu {
+    font-family: cursive;
+    font-size: 12px;
+    text-align: center;
+    margin: 1px;
+    padding: 4px;
+    position: relative;
+    font-weight: 580;
+    background: none;
+    border: 2px solid #646cff;
+    border-radius: 8px;
+    cursor: pointer;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    display: block;
+    flex-wrap: nowrap;
+    align-items: flex-start;
+    max-width: 100%;
+    height: auto;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+.menu a{
+    display: flex ;
+    max-width: 120px;
+    height: 80px;
+    box-sizing: border-box;
+    margin: 2px 0;
+    padding: 2px;
+    text-decoration: none;
+}
+.sudmenu {
+    background: linear-gradient(#646cff 0 0) no-repeat calc(200% - var(--p, 0%))
+    100% / 200% var(--p, 0.2em);
+    transition: 0.3s var(--t, 0s),
+    background-position 0.3s calc(0.3s - var(--t, 0s));
+}
+.sudmenu:hover {
+    --p: 100%;
+    --t: 0.3s;
+    color: #fff;
+}
+
+
+    .dropdown {
+      position: relative;
+      display: inline-block;
+      text-decoration: none;
+    }
+    .dropdown-content {
+      position: absolute;
+      top: 100%;
+      background: #F0F8FF;
+      min-width: 160px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      opacity: 0;
+      transform: translateY(-10px);
+      transition: all 0.3s;
+      pointer-events: none;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+    .dropdown:hover .dropdown-content {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    .dropdown-content a {
+      color: #416eb7;
+      padding: 0.5rem 1rem;
+      text-decoration: none;
+      display: block;
+    }
+    .dropdown-content a:hover {
+      background: #F0F8FF;
+      background-color: #416eb7;
+      color: #F0F8FF;
+      border-radius: 8px;
+    }
+    .btnpulse{
+      color: #800000;
+      height: auto;
+      width: 220px;
+      padding: 4px;
+      border: 2px solid goldenrod;
+      border-radius: 8px;
+      font-family: cursive;
+      font-size: 16px;
+    }
+    .btnpulse a{
+        text-decoration: none;
+        color: inherit;
+    }
+    .btnpulse1{
+      color: #800000;
+      height: auto;
+      width: 120px;
+      padding: 4px;
+      border: 2px solid goldenrod;
+      border-radius: 8px;
+      font-family: cursive;
+      font-size: 16px;
+    }
+    .btnpulse1 a{
+        text-decoration: none;
+        color: inherit;
+    }
+
+
+.boton-tarjeta {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 180px;
+    height: auto;
+}
+.boton-tarjeta:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+.boton-tarjeta a{
+  box-sizing: border-box;
+  display: inline-block;
+}
+.boton-tarjeta img {
+    max-width: 100%;
+    height: auto;
+    margin-top: auto;
+    justify-self: center;
+    box-sizing: border-box;
+}
